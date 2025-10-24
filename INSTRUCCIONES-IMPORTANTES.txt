@@ -1,0 +1,146 @@
+═══════════════════════════════════════════════════════════════════
+    🦅 OLIVER - DIPUTADO | LIBERTAD POPULAR
+    INSTRUCCIONES IMPORTANTES - LÉEME PRIMERO
+═══════════════════════════════════════════════════════════════════
+
+⚠️ PASOS OBLIGATORIOS ANTES DE DESPLEGAR ⚠️
+
+1. EDITAR TUS DATOS PERSONALES
+   ============================
+   Abre: src/data/candidatoData.ts
+   
+   CAMBIAR:
+   ✓ Línea 12: Tu número de WhatsApp (sin espacios, con código de país)
+   ✓ Línea 13: Tu email real
+   ✓ Líneas 14-17: Links reales de tus redes sociales
+   
+   Ejemplo:
+   whatsapp: "51987654321"  // ← SIN +, SIN espacios
+   email: "oliver@mimail.com"
+   facebook: "https://facebook.com/oliverdiputado"
+
+
+2. REEMPLAZAR FOTOS
+   ================
+   Carpeta: public/images/
+   
+   REEMPLAZAR:
+   ✓ oliver.jpg - Tu foto profesional
+   ✓ logo.png - Logo del partido (con texto)
+   ✓ logo-aguila.png - Solo el águila
+   
+   IMPORTANTE: Los archivos deben tener EXACTAMENTE estos nombres
+
+
+3. INSTALAR Y PROBAR LOCAL
+   ========================
+   En la terminal:
+   
+   npm install
+   npm run dev
+   
+   Abre: http://localhost:5173
+   Prueba TODOS los botones de WhatsApp y redes sociales
+
+
+4. DESPLEGAR EN VERCEL (GRATIS)
+   =============================
+   
+   Opción A - Desde GitHub (Recomendado):
+   - Sube tu proyecto a GitHub
+   - Ve a vercel.com
+   - Conecta tu repositorio
+   - Deploy automático
+   
+   Opción B - Directo:
+   npm install -g vercel
+   npm run build
+   vercel --prod
+
+
+═══════════════════════════════════════════════════════════════════
+
+📋 CHECKLIST FINAL (Marca cada uno antes de desplegar)
+
+[ ] Número de WhatsApp actualizado
+[ ] Email actualizado
+[ ] Links de Facebook, Instagram, TikTok, Twitter actualizados
+[ ] Foto de Oliver reemplazada
+[ ] Logos del partido reemplazados
+[ ] Probado localmente (npm run dev)
+[ ] Todos los botones de WhatsApp funcionan
+[ ] Formulario de contacto probado
+[ ] Revisado en móvil
+[ ] Textos y propuestas revisados
+
+═══════════════════════════════════════════════════════════════════
+
+🎨 ESTRUCTURA DE ARCHIVOS IMPORTANTES
+
+oliver-diputado/
+├── src/
+│   └── data/
+│       └── candidatoData.ts  ← ⚠️ EDITA AQUÍ TODO
+│
+└── public/
+    └── images/
+        ├── oliver.jpg         ← Tu foto
+        ├── logo.png          ← Logo con texto
+        └── logo-aguila.png   ← Logo águila sola
+
+═══════════════════════════════════════════════════════════════════
+
+📝 CÓMO EDITAR EL CONTENIDO
+
+Todo el contenido editable está en UN SOLO ARCHIVO:
+src/data/candidatoData.ts
+
+Puedes cambiar:
+- Biografía
+- Experiencia
+- Valores
+- Propuestas (agregar, quitar, modificar)
+- Datos de contacto
+- Eslogan
+
+NO necesitas tocar otros archivos para cambiar contenido.
+
+═══════════════════════════════════════════════════════════════════
+
+🌐 DESPUÉS DE DESPLEGAR EN VERCEL
+
+Vercel te dará un link como:
+https://oliver-diputado.vercel.app
+
+Puedes:
+✓ Compartir este link en redes sociales
+✓ Conectar tu dominio propio (opcional)
+✓ Ver estadísticas de visitas en Vercel
+
+═══════════════════════════════════════════════════════════════════
+
+❓ PROBLEMAS COMUNES
+
+Problema: "npm no se reconoce"
+Solución: Instala Node.js desde nodejs.org
+
+Problema: "Las imágenes no se ven"
+Solución: Verifica que estén en public/images/ con nombres exactos
+
+Problema: "WhatsApp no funciona"
+Solución: Verifica el número en candidatoData.ts (sin + ni espacios)
+
+═══════════════════════════════════════════════════════════════════
+
+✅ LISTO PARA EMPEZAR
+
+1. Lee este archivo completo
+2. Sigue los pasos en orden
+3. No te saltes ningún paso
+4. ¡Despliega tu página!
+
+═══════════════════════════════════════════════════════════════════
+
+¡Mucho éxito en tu campaña! 🦅🇵🇪
+
+Para soporte detallado, lee el archivo README.md

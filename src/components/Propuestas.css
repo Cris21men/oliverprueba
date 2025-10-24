@@ -1,0 +1,214 @@
+.propuestas {
+  position: relative;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--color-gray);
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.propuestas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+/* TARJETA DE PROPUESTA */
+.propuesta-card {
+  background: var(--color-white);
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.propuesta-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--color-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.propuesta-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.propuesta-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* ICONO */
+.propuesta-icon {
+  width: 70px;
+  height: 70px;
+  background: var(--color-primary);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: var(--color-secondary);
+  margin-bottom: 25px;
+  transition: all 0.4s ease;
+}
+
+.propuesta-card:hover .propuesta-icon {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4);
+}
+
+/* TÍTULO */
+.propuesta-titulo {
+  font-size: 1.5rem;
+  color: var(--color-secondary);
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* DESCRIPCIÓN */
+.propuesta-descripcion {
+  font-size: 1rem;
+  color: var(--color-gray);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* PUNTOS */
+.propuesta-puntos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.propuesta-puntos li {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: var(--color-gray-dark);
+  line-height: 1.6;
+}
+
+.propuesta-puntos .check-icon {
+  color: var(--color-primary);
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* CTA FINAL */
+.propuestas-cta {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #FFA500 100%);
+  border-radius: 20px;
+  padding: 50px 40px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+}
+
+.propuestas-cta h3 {
+  font-size: 2rem;
+  color: var(--color-secondary);
+  margin-bottom: 15px;
+}
+
+.propuestas-cta p {
+  font-size: 1.1rem;
+  color: var(--color-gray-dark);
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.propuestas-cta .btn {
+  background: var(--color-secondary);
+  color: var(--color-white);
+  font-size: 1.1rem;
+  padding: 15px 40px;
+}
+
+.propuestas-cta .btn:hover {
+  background: var(--color-white);
+  color: var(--color-secondary);
+  transform: translateY(-3px);
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .propuestas-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .propuesta-card {
+    padding: 30px 25px;
+  }
+
+  .propuesta-titulo {
+    font-size: 1.3rem;
+  }
+
+  .propuestas-cta {
+    padding: 40px 30px;
+  }
+
+  .propuestas-cta h3 {
+    font-size: 1.5rem;
+  }
+
+  .propuestas-cta p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .propuesta-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.75rem;
+  }
+
+  .propuesta-titulo {
+    font-size: 1.2rem;
+  }
+
+  .propuesta-descripcion {
+    font-size: 0.95rem;
+  }
+
+  .propuesta-puntos li {
+    font-size: 0.9rem;
+  }
+
+  .propuestas-cta {
+    padding: 30px 20px;
+  }
+}
